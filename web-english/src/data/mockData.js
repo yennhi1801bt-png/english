@@ -4,18 +4,27 @@ export const students = [
 ]
 
 export const teachers = [
-  { id: 1, name: 'Ms. Anna', email: 'anna@gmail.com', phone: '0900000001', subject: 'IELTS', status: 'Active' },
-  { id: 2, name: 'Mr. John', email: 'john@gmail.com', phone: '0900000002', subject: 'TOEIC', status: 'Active' }
+  { id: 1, username: 'teacher01', degree: 'Bachelor', note: 'IELTS instructor' },
+  { id: 2, username: 'teacher02', degree: 'Master', note: 'TOEIC instructor' }
 ]
 
 export const courses = [
-  { id: 1, name: 'IELTS Foundation', level: 'Beginner', fee: '3.000.000', duration: '3 months', status: 'Open' },
-  { id: 2, name: 'TOEIC 650+', level: 'Intermediate', fee: '2.500.000', duration: '2 months', status: 'Open' }
+  { id: 1, courseName: 'IELTS Foundation', description: 'Foundation course for IELTS beginners', note: 'Open enrollment' },
+  { id: 2, courseName: 'TOEIC 650+', description: 'TOEIC preparation course for intermediate learners', note: 'Evening class' }
 ]
 
 export const payments = [
   { id: 1, student: 'Nguyen Van A', course: 'IELTS', amount: '3.000.000', date: '12/05', status: 'Paid' },
   { id: 2, student: 'Tran Thi B', course: 'TOEIC', amount: '2.500.000', date: '14/05', status: 'Paid' }
+]
+
+export const schedules = [
+  { id: 1, class: 'IELTS A1', teacher: 'Ms. Anna', room: 'Room 01', time: 'Mon 18:00', status: 'Active' },
+  { id: 2, class: 'TOEIC B2', teacher: 'Mr. John', room: 'Room 02', time: 'Tue 19:00', status: 'Active' },
+  { id: 3, class: 'IELTS A2', teacher: 'Ms. Anna', room: 'Room 01', time: 'Wed 18:00', status: 'Active' },
+  { id: 4, class: 'TOEIC B1', teacher: 'Mr. John', room: 'Room 02', time: 'Thu 19:00', status: 'Active' },
+  { id: 5, class: 'IELTS B1', teacher: 'Ms. Anna', room: 'Room 03', time: 'Fri 18:00', status: 'Active' },
+  { id: 6, class: 'TOEIC A1', teacher: 'Mr. John', room: 'Room 01', time: 'Sat 10:00', status: 'Active' }
 ]
 
 export const activities = [
